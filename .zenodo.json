@@ -1,0 +1,25 @@
+{
+  "title": "SLRM Logos Core",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Wexionar"
+    }
+  ],
+  "description": "<p>1D Geometric Inference Engine for SLRM (Segmented Linear Regression Model). Performs deterministic linear segment interpolation with O(log N) binary search, optional distance-based quality filtering (R-filter), and extrapolation rejection.</p>",
+  "access_right": "open",
+  "license": "MIT",
+  "language": "eng",
+  "keywords": [
+    "slrm",
+    "logos core",
+    "1d interpolation",
+    "linear interpolation",
+    "piecewise linear",
+    "geometric inference",
+    "glass box",
+    "binary search",
+    "numpy",
+    "python"
+  ]
+}
